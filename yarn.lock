@@ -162,52 +162,72 @@
   dependencies:
     minipass "^7.0.4"
 
-"@scalar/helpers@0.9.2":
-  version "0.9.2"
-  resolved "https://registry.yarnpkg.com/@scalar/helpers/-/helpers-0.9.2.tgz#e030a20d47c108e3ebd085b0cd1a343e8f2f646a"
-  integrity sha512-hjyMpMZjTBZQhyByZmz5oUgRKUQJO5V5AOiJxsVEGbUmgA7sJRQeTrXLB+BEwzaKS5nm2opJeNyMBYLFNK4hiQ==
+"@scalar/helpers@0.11.1":
+  version "0.11.1"
+  resolved "https://registry.yarnpkg.com/@scalar/helpers/-/helpers-0.11.1.tgz#35aa508c57653d812891fbb05df500e580586e66"
+  integrity sha512-Knwbe0IYqFk0PPDoOKLasqglBHfyf9/zwWWqFsSNi/AtdjM29wSZXN6p8DFid6iB5B9epYH9YiSgJ6tpD00TEw==
 
-"@scalar/json-magic@0.12.19", "@scalar/json-magic@^0.12.15":
-  version "0.12.19"
-  resolved "https://registry.yarnpkg.com/@scalar/json-magic/-/json-magic-0.12.19.tgz#006adbd5c9cf7057e91a6c8047bab2c855c73cf3"
-  integrity sha512-1T4QoFYZ1nKt25xFeHtghAuZzaLq2X4CpCSLFXG0Fjcz6K2HIZqo+RtywfI0WD8RRRRgS34keo7X4Gv1BQUNoQ==
+"@scalar/helpers@0.12.0":
+  version "0.12.0"
+  resolved "https://registry.yarnpkg.com/@scalar/helpers/-/helpers-0.12.0.tgz#0e0d7cd697a5bea8f3ca12f12c974ee3a4089bcf"
+  integrity sha512-rcX0rFLiWWc0VBr/E+HkatubL0I0ZzxASQkd3032NWEMAEfNd2TiJ9kH46HwbSAOOl696ghxymWegjpjjvxwzA==
+
+"@scalar/json-magic@0.13.2":
+  version "0.13.2"
+  resolved "https://registry.yarnpkg.com/@scalar/json-magic/-/json-magic-0.13.2.tgz#04ade9bc5eebaa94ed8ee9530bb99815b9e1be53"
+  integrity sha512-T8rQw5u7+MSTDpUcd5ShX1taOUxpZMv2b/P6xsahdlv/u68VX/Bq/+uzuAf2xW8IIOy7BEP4MBggle/vMDgAXw==
   dependencies:
-    "@scalar/helpers" "0.9.2"
+    "@scalar/helpers" "0.11.1"
     pathe "^2.0.3"
-    yaml "^2.8.3"
+    yaml "^2.9.0"
 
-"@scalar/openapi-parser@^0.28.6":
-  version "0.28.11"
-  resolved "https://registry.yarnpkg.com/@scalar/openapi-parser/-/openapi-parser-0.28.11.tgz#d374e208e7154489d0b83139cb89c8110be12b23"
-  integrity sha512-veUkTrLbfT4mqsf3jtnLi8SnsQqXQsBnvyBzZzmu0NohyAIvSjFaYsTeWXx9frFrQSXyZGHIsaFJ9Dtrupf/0Q==
+"@scalar/json-magic@^0.13.2":
+  version "0.13.5"
+  resolved "https://registry.yarnpkg.com/@scalar/json-magic/-/json-magic-0.13.5.tgz#a2d78ec03ca39fd480a6201f13d5404a407b16eb"
+  integrity sha512-w5eENfKAkc4CYiLva3nGUhTaJfyi3szmZ3E7+EHlzahOUnbDmB9rAWyzt8GFCXbwxeTuR+1m7lO1PyV/QAid4A==
   dependencies:
-    "@scalar/helpers" "0.9.2"
-    "@scalar/json-magic" "0.12.19"
-    "@scalar/openapi-types" "0.9.4"
-    "@scalar/openapi-upgrader" "0.2.12"
+    "@scalar/helpers" "0.12.0"
+    pathe "^2.0.3"
+    undici "7.24.4"
+    yaml "^2.9.0"
+
+"@scalar/openapi-parser@^0.28.16":
+  version "0.28.16"
+  resolved "https://registry.yarnpkg.com/@scalar/openapi-parser/-/openapi-parser-0.28.16.tgz#ddcbc64fb63a5fa2817c7e9449377ccd19fac0b9"
+  integrity sha512-zHEQExXo58Nk7/Tju4y4HLVJ+B5nnDmR7vPhhHLVinL0z99aGrd6S/8HREupVpfAsim326pfzIbSM+UOvEbnOw==
+  dependencies:
+    "@scalar/helpers" "0.11.1"
+    "@scalar/json-magic" "0.13.2"
+    "@scalar/openapi-types" "0.9.5"
+    "@scalar/openapi-upgrader" "0.2.15"
     ajv "^8.17.1"
     ajv-draft-04 "^1.0.0"
     ajv-formats "^3.0.1"
     jsonpointer "^5.0.1"
     leven "^4.0.0"
-    yaml "^2.8.3"
+    yaml "^2.9.0"
 
-"@scalar/openapi-types@0.9.4", "@scalar/openapi-types@^0.9.1":
-  version "0.9.4"
-  resolved "https://registry.yarnpkg.com/@scalar/openapi-types/-/openapi-types-0.9.4.tgz#3745e05c1bcf0d12871d01a651fd8ef5731e5467"
-  integrity sha512-eUSIjZEBLEF2i2pvcNdzXhzlKx6qt+hZsNklLmCyzPBoXWxHcQaEClgMFavXDRRvJDdi6LkyjqGUqqf0XgRgFg==
+"@scalar/openapi-types@0.9.5":
+  version "0.9.5"
+  resolved "https://registry.yarnpkg.com/@scalar/openapi-types/-/openapi-types-0.9.5.tgz#6d5fc06781305db7153958bf04a261c6e2dfc809"
+  integrity sha512-czrz/zkVm1oPzrpYo3hI/iymfiw1s4dgJiQtwNi2U77Sqf3EQOGKsif4VNRa5suWMYRuPaFx5EiFM1FNEV4Whg==
 
-"@scalar/openapi-upgrader@0.2.12":
-  version "0.2.12"
-  resolved "https://registry.yarnpkg.com/@scalar/openapi-upgrader/-/openapi-upgrader-0.2.12.tgz#d170837ee17f1bada6fd809236bcffccc533a64c"
-  integrity sha512-oj8O79xVDCHx759owTknwyBAYynaDQ8NGa5wIHduEUAFCob4YnsMEaFDpsconzogchH/whOGzg63BXHST8XPAw==
+"@scalar/openapi-types@^0.9.5":
+  version "0.9.10"
+  resolved "https://registry.yarnpkg.com/@scalar/openapi-types/-/openapi-types-0.9.10.tgz#94b8258c656d9814f41f1dde8095d993a330faa0"
+  integrity sha512-rQVlvSLXvP3ljCY7BqKeJ07EjqtzJyaj1OTMVRVRBftmNmxupmmx1xNTnuLnaJIfGnrNEFLW7kyJofzH43wUPg==
+
+"@scalar/openapi-upgrader@0.2.15":
+  version "0.2.15"
+  resolved "https://registry.yarnpkg.com/@scalar/openapi-upgrader/-/openapi-upgrader-0.2.15.tgz#35697b03a377230a961c82d99688ad2f1582fc44"
+  integrity sha512-yqROK9U96ElasEL4Wl/+PIjQZlqrQXVUUpXk9PA6xBnrp8KdEv7at8pR5gsZkvddJfYVwLILPlctyqUg4u4YZA==
   dependencies:
-    "@scalar/openapi-types" "0.9.4"
+    "@scalar/openapi-types" "0.9.5"
 
-"@typespec/asset-emitter@^0.79.1":
-  version "0.79.1"
-  resolved "https://registry.yarnpkg.com/@typespec/asset-emitter/-/asset-emitter-0.79.1.tgz#bacb659f18ffa0ec8fb3b5a47f8e304bca8a226a"
-  integrity sha512-53s3GLu5BwNkl7Itr/OizfhymTV2u7k5/cwjUOAt03AUDfiKlwbsp+iCIsq1vccJuoDOiXOceJOfL8rAf4/9LQ==
+"@typespec/asset-emitter@^0.79.2":
+  version "0.79.3"
+  resolved "https://registry.yarnpkg.com/@typespec/asset-emitter/-/asset-emitter-0.79.3.tgz#da7ff0887ef2b3270bf4c47d21818eec2a1aabc2"
+  integrity sha512-mqEcgz4wSLe+Y8epvOTJnoOar/ePLSA/xirIaCSPVUvdbZo+fKvPfnKNiPvwtSuhEYlDPewva3PLTPtOTe6GXA==
 
 "@typespec/compiler@1.14.0":
   version "1.14.0"
@@ -236,16 +256,16 @@
   resolved "https://registry.yarnpkg.com/@typespec/http/-/http-1.14.0.tgz#2daf72076372f058675d205bb2df706100623aae"
   integrity sha512-W+heCzu8K63AVcoX8MachVWaRxSAMFWOI1yBTc2Kq8QHaJeDiLL5JbU8VfTZ4tL/6EoGSdKfIT5ZNRW7oVCzhg==
 
-"@typespec/openapi3@1.14.0":
-  version "1.14.0"
-  resolved "https://registry.yarnpkg.com/@typespec/openapi3/-/openapi3-1.14.0.tgz#cb6bdbb07a00b268ad935d430fc2cec57c5c8b1c"
-  integrity sha512-14wjep65fvxWQHObYMaT2zISzwfdkArQ2SPkM7+t5pvAWMwKn4dnv7rSP4QRvxqjaiLsQAz7GT1SS8DaX9BhgA==
+"@typespec/openapi3@1.16.0":
+  version "1.16.0"
+  resolved "https://registry.yarnpkg.com/@typespec/openapi3/-/openapi3-1.16.0.tgz#63b2edb7b0cb5b2df4011e905c36511d4d331186"
+  integrity sha512-eRyTwn4w5hWSRm15ys20O2Jp1aHDPHp6TZsctOsG3nxo+N50Qg7Epgu44ATsxaELmnCEg9G0B7N9czZKb51dSQ==
   dependencies:
-    "@scalar/json-magic" "^0.12.15"
-    "@scalar/openapi-parser" "^0.28.6"
-    "@scalar/openapi-types" "^0.9.1"
-    "@typespec/asset-emitter" "^0.79.1"
-    yaml "^2.8.3"
+    "@scalar/json-magic" "^0.13.2"
+    "@scalar/openapi-parser" "^0.28.16"
+    "@scalar/openapi-types" "^0.9.5"
+    "@typespec/asset-emitter" "^0.79.2"
+    yaml "^2.9.0"
 
 "@typespec/openapi@1.14.0":
   version "1.14.0"
@@ -516,6 +536,11 @@ temporal-utils@1.0.1:
   resolved "https://registry.yarnpkg.com/temporal-utils/-/temporal-utils-1.0.1.tgz#faf276e216512ccd1575a4705a58d73a091aeb82"
   integrity sha512-HAixuesxFQIUaQk3ptX2jhfO/FsOkgVkDDMawvp6n/fkB1q6BKfs3lURw9I+pK/2e2e/q/vrLrxmeqauBoyGMQ==
 
+undici@7.24.4:
+  version "7.24.4"
+  resolved "https://registry.yarnpkg.com/undici/-/undici-7.24.4.tgz#873bce680d7c6354c941399fd4e8ea4563de4ea7"
+  integrity sha512-BM/JzwwaRXxrLdElV2Uo6cTLEjhSb3WXboncJamZ15NgUURmvlXvxa6xkwIOILIjPNo9i8ku136ZvWV0Uly8+w==
+
 vscode-jsonrpc@9.0.1:
   version "9.0.1"
   resolved "https://registry.yarnpkg.com/vscode-jsonrpc/-/vscode-jsonrpc-9.0.1.tgz#5e848a4addf004b6337156f7858a006e0838b4f5"
@@ -565,10 +590,10 @@ yallist@^5.0.0:
   resolved "https://registry.yarnpkg.com/yallist/-/yallist-5.0.0.tgz#00e2de443639ed0d78fd87de0d27469fbcffb533"
   integrity sha512-YgvUTfwqyc7UXVMrB+SImsVYSmTS8X/tSrtdNZMImM+n7+QTriRXyXim0mBrTXNeqzVF0KWGgHPeiyViFFrNDw==
 
-yaml@^2.8.3:
-  version "2.9.0"
-  resolved "https://registry.yarnpkg.com/yaml/-/yaml-2.9.0.tgz#78274afd93598a1dfdd6130df6a566defcbf9aa4"
-  integrity sha512-2AvhNX3mb8zd6Zy7INTtSpl1F15HW6Wnqj0srWlkKLcpYl/gMIMJiyuGq2KeI2YFxUPjdlB+3Lc10seMLtL4cA==
+yaml@^2.8.3, yaml@^2.9.0:
+  version "2.9.1"
+  resolved "https://registry.yarnpkg.com/yaml/-/yaml-2.9.1.tgz#c16233fb31944e705cfefaff38795587f57588ce"
+  integrity sha512-3NxN8+78OdzbT7C/WjGsyfPAtJaN3FNDsWxv7Y7mcDsT/oOmgW8BpyQQFFBnvZE3j9Y2Sdz1ULFLezL7Eb2yFw==
 
 yargs-parser@^22.0.0:
   version "22.0.0"
